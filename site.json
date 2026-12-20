@@ -1,0 +1,31 @@
+{
+  "name": "Global Study Compass",
+  "initials": "GS",
+  "title": "Global Study Compass — 2026/27 student visa costs and graduate work routes, compared",
+  "tagline": "Fees, proof of funds, health cover and post-study work visas for the UK, Canada, Australia and Germany.",
+  "description": "Original English guides comparing 2026/27 student visas and graduate work visas for the UK, Canada, Australia and Germany: application fees, living-cost requirements, health insurance and work-after-study routes, from official sources.",
+  "author": "Global Study Compass",
+  "email": "frise4u@gmail.com",
+  "domain": "ones4u.github.io/global-study-compass",
+  "base_path": "/global-study-compass",
+  "ga4_id": "",
+  "logo_text": "Global Study Compass",
+  "eyebrow": "UK · Canada · Australia · Germany",
+  "headline": "What studying abroad costs before you land — and what you can stay for afterwards.",
+  "subheadline": "Official 2026/27 student visa fees, living-cost proof, health charges and graduate work routes for four major destinations, checked against government sources on 21 December 2026.",
+  "footer_note": "Global Study Compass is an independent guide and test edition. It is not immigration, tax or legal advice. Visa fees, thresholds and rules change — confirm the current figure on the official government page or with your university's international office before you apply.",
+  "disclosure_short": "This site carries no advertising or affiliate links at launch. If partner links are added they will be labelled. See the affiliate disclosure.",
+  "colors": {
+    "accent": "#1f3a6e",
+    "accent_2": "#c26a1b",
+    "paper": "#f9fafc",
+    "surface": "#eef2f9",
+    "ink": "#1a2130",
+    "muted": "#596377",
+    "line": "#d9e0ee"
+  },
+  "nav_pages": [
+    {"slug": "about", "label": "About"},
+    {"slug": "contact", "label": "Contact"}
+  ]
+}

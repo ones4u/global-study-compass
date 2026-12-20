@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ones4u.github.io/global-study-compass/sitemap.xml

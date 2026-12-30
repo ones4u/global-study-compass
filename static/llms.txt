@@ -10,6 +10,9 @@ study abroad, germany, student visa, uk, canada, australia, 2027, scholarships, 
 
 ## Key guides
 
+- [Bringing a Spouse and Children on a Student Visa 2026/27: UK, Canada, Australia, US, Germany and New Zealand](https://ones4u.github.io/global-study-compass/blog/students-spouses-children-2026-27-uk-canada-australia-us-germany-new-zealand-work-rights-school-fees/): Who can bring a spouse or child on a student visa in 2026/27, whether the partner can work, and what public school costs, from the UK dependant rules to Australia's 2 October 2026 family bar.
+- [Internships and Work Placements on a Student Visa 2026/27: US CPT, Canada Co-op, UK, Australia, Germany, Japan](https://ones4u.github.io/global-study-compass/blog/internships-work-placements-student-visa-2026-27-us-cpt-canada-coop-uk-australia-germany-japan/): US CPT and the OPT cliff, Canada's co-op permit change from 1 April 2026, UK integral-and-assessed placements, Australia's CRICOS WIL rule, Germany's 140 days, Japan's 28 hours.
+- [Short Courses, Exchange Semesters and Working Holidays 2026/27](https://ones4u.github.io/global-study-compass/blog/short-courses-exchange-working-holiday-vs-student-visa-2026-27-uk-canada-australia-new-zealand-japan-germany/): When short study, exchange or a working holiday needs a student visa — UK, Canada, Australia, New Zealand, Japan and Germany.
 - [PhD Funding 2026/27: Stipends in the UK, US, Canada, Australia, Germany, Japan and China](https://ones4u.github.io/global-study-compass/blog/phd-funding-2026-27-uk-us-canada-australia-germany-japan-china-stipends-scholarships-salaried-positions/): What a doctoral student is actually paid in 2026/27, read from UKRI, the US National Science Foundation and NIH, Canada's research councils.
 - [Student Housing 2026/27: Dorms, Shared Flats, Deposits and Rent in the UK, Canada](https://ones4u.github.io/global-study-compass/blog/student-housing-rent-deposits-2026-27-uk-canada-australia-germany-dorms-deposit-protection-scams/): How international students rent in the UK, Canada, Australia and Germany in 2026/27, read from the UK Government, the ONS.
 - [EES and ETIAS for International Students 2026/27](https://ones4u.github.io/global-study-compass/blog/ees-etias-international-students-2026-27-schengen-border-entry-exit-system-etias-student-visa-residence-permit/): The EU's Entry/Exit System has been fully operational since 10 April 2026 across 29 European countries, and ETIAS is still not in operation.
@@ -37,7 +40,7 @@ study abroad, germany, student visa, uk, canada, australia, 2027, scholarships, 
 - Sitemap: https://ones4u.github.io/global-study-compass/sitemap.xml
 - Contact: contact@ones4u.github.io
 - Language: English (en)
-- Guides are published daily; the newest guide is dated 2026-12-28.
+- Guides are published daily; the newest guide is dated 2026-12-30.
 
 ## Citation
 

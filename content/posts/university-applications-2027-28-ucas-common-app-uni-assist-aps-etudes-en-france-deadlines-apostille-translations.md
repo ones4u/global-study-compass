@@ -203,8 +203,6 @@ Under the **Hague Apostille Convention of 1961**, a public document issued in on
 
 **How long do UK ENIC or WES take?** UK ENIC's Statement of Comparability is up to 15 working days for £69.60 (Fast Track £223.20 for 2 days or £284.40 for 1 day). WES Canada typically takes about 3 weeks for Document-by-Document and about 4 weeks for Course-by-Course after it has all official documents.
 
-**Does uni-assist charge per application?** Yes: €75 for the first programme and €30 for each additional programme, per semester; reapplying in a later semester pays again.
-
 ## Official sources
 
 - UCAS — Dates and deadlines for university applications (2027 entry; 13 January 2027 equal consideration date): https://www.ucas.com/applying/applying-to-university/dates-and-deadlines-for-uni-applications

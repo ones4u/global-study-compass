@@ -10,6 +10,7 @@ study abroad, germany, student visa, uk, canada, australia, 2027, scholarships, 
 
 ## Key guides
 
+- [University Applications 2027/28: UCAS, Common App, OUAC, uni-assist, APS and Études en France Deadlines, Fees, Apostilles and Translations](https://ones4u.github.io/global-study-compass/blog/university-applications-2027-28-ucas-common-app-uni-assist-aps-etudes-en-france-deadlines-apostille-translations/): UCAS £34.50 by 13 January 2027, Common App $75–$100, OUAC C$159, uni-assist €75, APS fees, Études en France dates, apostille (£35–£45), UK ENIC £69.60 and WES C$133–284.
 - [Changing School, Major or Deferring Studies 2026/27: UK, Canada, Australia, US and Germany](https://ones4u.github.io/global-study-compass/blog/changing-school-major-deferral-student-visa-2026-27-uk-canada-australia-us-germany/): Changing DLI or course, deferral and the visa impact in five countries: UK 60-day curtailment, Canada's new permit and PAL, Australia's 12-month rule, US SEVIS transfer, Germany's 18-month phase.
 - [Bringing a Spouse and Children on a Student Visa 2026/27: UK, Canada, Australia, US, Germany and New Zealand](https://ones4u.github.io/global-study-compass/blog/students-spouses-children-2026-27-uk-canada-australia-us-germany-new-zealand-work-rights-school-fees/): Who can bring a spouse or child on a student visa in 2026/27, whether the partner can work, and what public school costs, from the UK dependant rules to Australia's 2 October 2026 family bar.
 - [Internships and Work Placements on a Student Visa 2026/27: US CPT, Canada Co-op, UK, Australia, Germany, Japan](https://ones4u.github.io/global-study-compass/blog/internships-work-placements-student-visa-2026-27-us-cpt-canada-coop-uk-australia-germany-japan/): US CPT and the OPT cliff, Canada's co-op permit change from 1 April 2026, UK integral-and-assessed placements, Australia's CRICOS WIL rule, Germany's 140 days, Japan's 28 hours.
@@ -41,7 +42,7 @@ study abroad, germany, student visa, uk, canada, australia, 2027, scholarships, 
 - Sitemap: https://ones4u.github.io/global-study-compass/sitemap.xml
 - Contact: contact@ones4u.github.io
 - Language: English (en)
-- Guides are published daily; the newest guide is dated 2026-12-30.
+- Guides are published daily; the newest guide is dated 2026-12-31.
 
 ## Citation
 

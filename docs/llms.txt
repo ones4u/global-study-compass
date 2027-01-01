@@ -10,6 +10,7 @@ study abroad, germany, student visa, uk, canada, australia, 2027, scholarships, 
 
 ## Key guides
 
+- [Post-Study Work Visas 2027: UK Graduate (18 months from 1 January 2027), Canada PGWP, Australia 485, US OPT/STEM, Germany and Japan](https://ones4u.github.io/global-study-compass/blog/post-study-work-visas-2027-uk-graduate-18-months-canada-pgwp-australia-485-us-opt-stem-germany-18-month-japan/): the UK Graduate visa cut to 18 months for applications from 1 January 2027 at £937 plus the health surcharge, Canada PGWP CAD 255 and the 2027 field-of-study list, Australia 485 at AUD 5,750 plus AUD 1,500 onshore, US OPT 12 + 24 months at US$470, Germany's 18-month permit and 2027 Blue Card thresholds (€53,100 / €48,108.60), and Japan's one-year job-hunting status and J-Find.
 - [International Students' Real Cost of Living 2026/27: Official Proof-of-Funds vs Hidden Costs and Remittance](https://ones4u.github.io/global-study-compass/blog/international-student-cost-of-living-hidden-costs-remittance-2026-27-uk-us-canada-australia-germany-japan-proof-of-funds-textbooks-insurance-deposits/): Official living-cost figures for 2026/27 (UK £1,570 London / £1,203 outside; Canada CAD 23,448; Australia AUD 29,710; Germany €11,904 blocked account; US I-20 US$46,566–66,105; Japan about ¥2 million) against the hidden costs — visa fees, IHS, OSHC, UHIP, SEVIS, textbooks, deposits — and World Bank remittance costs (6.36% global; South Korea 5.47%).
 - [University Applications 2027/28: UCAS, Common App, OUAC, uni-assist, APS and Études en France Deadlines, Fees, Apostilles and Translations](https://ones4u.github.io/global-study-compass/blog/university-applications-2027-28-ucas-common-app-uni-assist-aps-etudes-en-france-deadlines-apostille-translations/): UCAS £34.50 by 13 January 2027, Common App $75–$100, OUAC C$159, uni-assist €75, APS fees, Études en France dates, apostille (£35–£45), UK ENIC £69.60 and WES C$133–284.
 - [Changing School, Major or Deferring Studies 2026/27: UK, Canada, Australia, US and Germany](https://ones4u.github.io/global-study-compass/blog/changing-school-major-deferral-student-visa-2026-27-uk-canada-australia-us-germany/): Changing DLI or course, deferral and the visa impact in five countries: UK 60-day curtailment, Canada's new permit and PAL, Australia's 12-month rule, US SEVIS transfer, Germany's 18-month phase.
@@ -43,7 +44,7 @@ study abroad, germany, student visa, uk, canada, australia, 2027, scholarships, 
 - Sitemap: https://ones4u.github.io/global-study-compass/sitemap.xml
 - Contact: contact@ones4u.github.io
 - Language: English (en)
-- Guides are published daily; the newest guide is dated 2026-12-31.
+- Guides are published daily; the newest guide is dated 2027-01-01.
 
 ## Citation
 

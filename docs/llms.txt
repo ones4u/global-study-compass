@@ -10,6 +10,7 @@ study abroad, germany, student visa, uk, canada, australia, 2027, scholarships, 
 
 ## Key guides
 
+- [Foreign Degree Recognition and Credential Evaluation 2026/27: UK ENIC, WES, ECE, anabin and ZAB, ENIC-NARIC and the Apostille](https://ones4u.github.io/global-study-compass/blog/foreign-degree-recognition-credential-evaluation-2026-27-uk-enic-wes-anabin-enic-naric-apostille/): UK ENIC Statement of Comparability £69.60 (15 working days), WES Course-by-Course US$186–239 and ECE US$199, WES Canada ECA C$264 valid five years with CES/ICAS/IQAS/ICES alternatives, Germany's free anabin and the €208 ZAB Statement of Comparability (about 3 months), Australia's VETASSESS skills assessment at A$1,146 from 9 September 2026, the 1961 Apostille Convention with 130 Contracting Parties (Thailand in force 28 February 2027), and fraud checks.
 - [Student Visa Compliance, Attendance, Academic Failure and Appeals 2026/27: UK, US, Canada, Australia and Germany](https://ones4u.github.io/global-study-compass/blog/student-visa-compliance-attendance-academic-failure-appeals-2026-27-uk-us-canada-australia-germany/): what happens to the student visa when studies go wrong: the UK academic engagement policy (15 hours a week, 70% for three months) and 60-day curtailment, US SEVIS termination for suspension with no grace period and Form I-539 reinstatement (US$470/$420, five-month rule), Canada's IRPR 220.1 conditions and March/November DLI compliance reports, Australia's condition 8202 and 80% attendance rule with 20 working days to appeal and ART review in 28 days, and Germany's §16b revocation, nine-month rescue and €11,904 blocked account.
 - [Post-Study Work Visas 2027: UK Graduate (18 months from 1 January 2027), Canada PGWP, Australia 485, US OPT/STEM, Germany and Japan](https://ones4u.github.io/global-study-compass/blog/post-study-work-visas-2027-uk-graduate-18-months-canada-pgwp-australia-485-us-opt-stem-germany-18-month-japan/): the UK Graduate visa cut to 18 months for applications from 1 January 2027 at £937 plus the health surcharge, Canada PGWP CAD 255 and the 2027 field-of-study list, Australia 485 at AUD 5,750 plus AUD 1,500 onshore, US OPT 12 + 24 months at US$470, Germany's 18-month permit and 2027 Blue Card thresholds (€53,100 / €48,108.60), and Japan's one-year job-hunting status and J-Find.
 - [International Students' Real Cost of Living 2026/27: Official Proof-of-Funds vs Hidden Costs and Remittance](https://ones4u.github.io/global-study-compass/blog/international-student-cost-of-living-hidden-costs-remittance-2026-27-uk-us-canada-australia-germany-japan-proof-of-funds-textbooks-insurance-deposits/): Official living-cost figures for 2026/27 (UK £1,570 London / £1,203 outside; Canada CAD 23,448; Australia AUD 29,710; Germany €11,904 blocked account; US I-20 US$46,566–66,105; Japan about ¥2 million) against the hidden costs — visa fees, IHS, OSHC, UHIP, SEVIS, textbooks, deposits — and World Bank remittance costs (6.36% global; South Korea 5.47%).
@@ -45,7 +46,7 @@ study abroad, germany, student visa, uk, canada, australia, 2027, scholarships, 
 - Sitemap: https://ones4u.github.io/global-study-compass/sitemap.xml
 - Contact: contact@ones4u.github.io
 - Language: English (en)
-- Guides are published daily; the newest guide is dated 2027-01-01.
+- Guides are published daily; the newest guide is dated 2027-01-02.
 
 ## Citation
 
